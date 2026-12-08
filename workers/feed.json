@@ -2,11 +2,29 @@
   "schema": 1,
   "name": "remyral-worker-feed",
   "channel": "stable",
-  "generatedAt": "2026-12-08T12:26:34.643Z",
+  "generatedAt": "2026-12-08T15:09:59.107Z",
   "catalogKeys": [
     "T7jJpg2NdDhvsDT6410kvx902nAOFLzKI4z3V_Qv3Fw"
   ],
   "releases": [
+    {
+      "version": "1.2.25",
+      "channel": "stable",
+      "publishedAt": "2026-12-08T15:09:33.459Z",
+      "protocolVersions": [
+        "1.0"
+      ],
+      "minNode": "24.11.0",
+      "sha256": "714273509e86561eec52ce5a26b613fd006c319d1e98cbca9c77100f9fc67557",
+      "size": 5431577,
+      "bundle": {
+        "path": "1.2.25/release.json",
+        "sha256": "f92d2c33387164344c5b54cf4d624cc33dd8a48584064998c8f4e0836217c943",
+        "size": 14130023
+      },
+      "summary": "",
+      "notes": ""
+    },
     {
       "version": "1.2.24",
       "channel": "stable",
@@ -75,24 +93,6 @@
         "path": "1.2.21/release.json",
         "sha256": "b2bcdc24ecfc73a0dd060893e701f5c71c0c4feb3823e109440db9dd018365b4",
         "size": 13933335
-      },
-      "summary": "",
-      "notes": ""
-    },
-    {
-      "version": "1.2.20",
-      "channel": "stable",
-      "publishedAt": "2026-11-23T21:21:18.487Z",
-      "protocolVersions": [
-        "1.0"
-      ],
-      "minNode": "24.11.0",
-      "sha256": "5c057ab082d6c57cd50a7ae69b115bb4a21964e2d7067d650d16a897da661e0e",
-      "size": 5398999,
-      "bundle": {
-        "path": "1.2.20/release.json",
-        "sha256": "4c20aea2965d7b7c3232399090440f295697bc2a0dab98e33b481fefe4ddfde5",
-        "size": 13834459
       },
       "summary": "",
       "notes": ""
