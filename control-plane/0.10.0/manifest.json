@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "name": "remyral-control-plane",
+  "version": "0.10.0",
+  "channel": "stable",
+  "commit": "7ffe7e20cdfd64f2cb4f4750ae2991012c81d88c",
+  "createdAt": "2026-12-17T11:49:31.021Z",
+  "images": {
+    "master": "ghcr.io/dotka/remyral-master@sha256:bf537eb9d938316e47804d0d28c3d9070608e037d9ba9c9b925c76c965bdb32f",
+    "web": "ghcr.io/dotka/remyral-web@sha256:da81e04c5ccb68f937b302a8cae2efc647d038718b65ffa0a03fb15e6dcd6508",
+    "backup": "ghcr.io/dotka/remyral-backup@sha256:382ca66698a70328be4885048a17846e2dbd114248de3be264725e23cb2879dd"
+  },
+  "minWorkerVersion": "1.2.21",
+  "migrationsHead": "0223",
+  "breaking": [],
+  "requirements": {
+    "docker": "24.0.0",
+    "compose": "2.24.0",
+    "openssl": "3.0.0",
+    "memoryMiB": 3500,
+    "diskGiB": 10
+  },
+  "trustedKeys": [
+    "WdOSMgYAE6UjtBX32o62ho-mW-tVZ-SkuNHK7Dl4W6w"
+  ],
+  "files": {
+    "compose.yaml": "4c2a652ee0a747c3ba082dfe4ddc65a185bb47d54f92a71dba9d11ef7eb577ee",
+    "compose.selfhost.yaml": "71d1f49bd351a44ad5846a275c2e95c45ee94a4ca5457c2d26de3dad9f97e274",
+    "remyral-ctl": "623e3f25e95b850fe1aa93ad6f2b0e472262d6b16e6e387444ffd0e0fb267105",
+    "install.sh": "623e3f25e95b850fe1aa93ad6f2b0e472262d6b16e6e387444ffd0e0fb267105",
+    "NOTES.md": "5bb211aafc630a67c4065e3f5c26dd5c406e9f03e1c3c39c8d45208e30bca107",
+    "INSTALL.md": "67c8feb05222a5f7ee13aa5bb112d86f6f1cc090cf537babe77c427688a656a4",
+    "KURULUM.md": "3d241e22fcfd186ca690758b9157d5a92165b58b31a3b14f51812d34aa8e9061"
+  }
+}
